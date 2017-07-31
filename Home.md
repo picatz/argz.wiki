@@ -2,17 +2,23 @@
 Welcome to the **Argz** wiki!
 
 ## What is Argz?
-Simply put: Argz is a command-line application library for Crystal. It provides several features for building full-fledged command-line applications or for being a starting off point to build your own command-line application framework.
+Simply put: Argz is a command-line application library for Crystal. 
+
+##### What does it do though?
+It provides several features for building full-fledged command-line applications or for being a starting off point to build your own command-line application framework. Or perhaps something I haven't thought of yet.
 
 ## Hello World
-In Crystal, much like in Ruby ( _or even Python_ ) -- a simple application to print hello world to the screen would be a simple one-line program. This is probably one of the first things you may write when beginning to program in many languages or following tutorials.
+In Crystal, much like in Ruby ( _or even Python_ ) -- a simple application to print hello world to the screen would be a simple one-line program. 
 
 ```crystal
 puts "Hello World"
 ```
+This is probably one of the first things you may write when beginning to program in many languages or following tutorials.
 
 ### Extending Hello World to a Full Fledged Command-Line Application
-Now that we know how to print `Hello World` to the screen, we may want to ship our brand new project out for all of our friends and co-workers to use to see the speed and efficiency of writing Crystal code. You may want to revise the application or extend features later on ( because, well, it is just a hello world application ) so you decide to make it a bit more official and use **Argz** to quickly bootstrap a decent looking command-line application.
+Now that we know how to print `Hello World` to the screen, we may want to ship our brand new project out for all of our friends and co-workers to use to see the speed and efficiency of writing Crystal code. 
+
+You may want to revise the application or extend features later on ( because, well, it is just a hello world application ) so you decide to make it a bit more official and use **Argz** to quickly bootstrap a decent looking command-line application.
 
 ```crystal
 require "argz"
