@@ -2,7 +2,7 @@
 Welcome to the **Argz** wiki!
 
 ## What is Argz?
-Simply put: Argz is a command-line application library for Crystal. 
+Simply put: [Argz](https://github.com/picatz/argz) is a [command-line](https://en.wikipedia.org/wiki/Command-line_interface) application [library](https://crystalshards.xyz/?filter=argz) for [Crystal](https://crystal-lang.org/). 
 
 ##### What does it do though?
 It provides several features for building full-fledged command-line applications or for being a starting off point to build your own command-line application framework. Or perhaps something I haven't thought of yet.
