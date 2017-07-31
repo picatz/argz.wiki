@@ -2,7 +2,7 @@
 Welcome to the **Argz** wiki!
 
 ## What is Argz?
-Simply put: Command-line application library for Crystal. It provides several features for building full-fledged command-line applications are being a starting off point to build your own command-line application framework.
+Simply put: Argz is a command-line application library for Crystal. It provides several features for building full-fledged command-line applications or for being a starting off point to build your own command-line application framework.
 
 ## Hello World
 In Crystal, much like in Ruby ( _or even Python_ ) -- a simple application to print hello world to the screen would be a simple one-line program. This is probably one of the first things you may write when beginning to program in many languages or following tutorials.
